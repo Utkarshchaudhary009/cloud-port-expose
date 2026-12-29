@@ -1,0 +1,13 @@
+name: coderabbit-autoreview
+
+on:
+  pull_request_target:
+    types: [opened, ready_for_review]
+
+permissions: {}
+
+jobs:
+  request:
+    uses: Utkarshchaudhary009/tubelens/.github/workflows/coderabbit-autoreview.yml@main
+    secrets:
+      PAT: ${{ secrets.PAT }}
